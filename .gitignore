@@ -1,0 +1,65 @@
+#################################
+# .NET / ASP.NET Core
+#################################
+
+# Build artifacts
+bin/
+obj/
+
+# User specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.userprefs
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# NuGet packages (optional – nur cache, nicht packages.lock.json)
+*.nupkg
+*.snupkg
+packages/
+*.nuget
+
+# Publish output
+**/wwwroot/
+**/publish/
+**/release/
+
+#################################
+# Visual Studio / VS Code
+#################################
+
+# VS Code settings
+.vscode/
+
+# Visual Studio generated files
+*.vs/
+.vs/
+
+# Temporary files
+*.tmp
+*.temp
+
+#################################
+# System files
+#################################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+#################################
+# Logs
+#################################
+*.log
+
+#################################
+# Node (falls dein Frontend später ein Build-System nutzt)
+#################################
+node_modules/
+dist/
